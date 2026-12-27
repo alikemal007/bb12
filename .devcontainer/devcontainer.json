@@ -1,0 +1,7 @@
+{
+  "name": "BB12",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "forwardPorts": [8712],
+  "portsAttributes": { "8712": { "label": "BB12", "onAutoForward": "openBrowser" } },
+  "postAttachCommand": "python3 bb12.py --sessiz"
+}
