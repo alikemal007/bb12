@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>BB12 Okul Yönetimi</title>
+<meta name="claude:search" content="BB12, Türkçe okul yönetim programının tıklanınca çalışan deneme sürümü. Müdür, öğretmen, veli veya öğrenci seçilip yoklama, ödev, sınav, ders programı ve mesaj ekranları uydurma verilerle denenir. Yeşil başlıklı, soldan menülü bir okul bilgi sistemi.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>:root{color-scheme:light}
+:root{--ana:#1f5c4d;--koyu:#173f36;--acik:#e9f1ee;--vurgu:#c8553d;--yazi:#22302c;--soluk:#5d6e68;--cizgi:#d6e0dc;--zemin:#f6f8f7}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--yazi);background:var(--zemin)}
+a{color:var(--ana)}h1{font-size:24px;margin:0 0 16px}h2{font-size:16px;margin:0 0 10px}
+.uyari{background:#fff1c9;color:#5d4500;text-align:center;font-size:13px;padding:4px}
+header{display:flex;align-items:center;gap:14px;background:var(--koyu);color:#fff;padding:10px 18px;flex-wrap:wrap}
+header a{color:#fff;text-decoration:none}.logo{font-size:24px;letter-spacing:1px}.logo b{color:#f2b179}.giris .logo b{color:var(--vurgu)}
+header .ara{flex:1;max-width:340px;margin-right:auto}header .ara input{width:100%}header form{margin:0}.zil{margin-left:auto}.zil b{background:var(--vurgu);border-radius:9px;padding:0 7px}
+.kisi{position:relative}.kisi summary{cursor:pointer}.kisi div{position:absolute;right:0;top:30px;background:#fff;color:var(--yazi);padding:12px 16px;border-radius:8px;box-shadow:0 6px 24px #0003;z-index:9;min-width:180px}.kisi a{color:var(--ana);display:block;margin:6px 0}
+#menuac{display:none;background:none;border:0;color:#fff;font-size:22px;padding:4px 8px}
+.govde{display:flex;align-items:flex-start}nav{width:236px;flex:none;padding:14px 10px}nav a,nav .yakin{display:block;padding:6px 12px;border-radius:6px;text-decoration:none}nav a:hover{background:var(--acik)}nav a.su{background:var(--ana);color:#fff}
+nav summary{cursor:pointer;padding:7px 12px;font-weight:600}nav details a,nav details .yakin{margin-left:14px}.yakin{color:var(--soluk)}.yakin i{font-size:12px}
+main{flex:1;min-width:0;padding:22px 26px 60px}
+input,select,textarea,button{font:inherit;padding:8px 10px;border:1px solid #b9c7c1;border-radius:6px;background:#fff;color:inherit;max-width:100%}
+input[type=radio],input[type=checkbox]{width:18px;height:18px;vertical-align:-3px}
+:focus-visible{outline:3px solid #f2b179;outline-offset:1px}
+button,.dg,.ana{cursor:pointer;background:var(--acik);border:1px solid var(--cizgi);border-radius:6px;text-decoration:none;color:var(--koyu)}
+.ana{background:var(--ana);color:#fff;border-color:var(--ana);padding:9px 16px;display:inline-block}.dg{padding:4px 10px;font-size:13px;display:inline-block;white-space:nowrap}.sil{color:#a3321d}.duz{padding:4px 0;border:0;background:none}
+.ust{display:flex;gap:12px;align-items:center;margin-bottom:12px;flex-wrap:wrap}.ust .dg{padding:9px 14px;font-size:15px}
+.suz{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.kaydir{overflow-x:auto;background:#fff;border:1px solid var(--cizgi);border-radius:8px;margin-bottom:14px}table{border-collapse:collapse;width:100%}
+th{text-align:left;background:var(--acik);font-size:13px;white-space:nowrap}th,td{padding:8px 12px;border-bottom:1px solid var(--cizgi);vertical-align:top}tr:last-child td{border-bottom:0}
+.isl{display:flex;gap:6px;justify-content:flex-end}.isl form{margin:0}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;background:#fff;border:1px solid var(--cizgi);border-radius:8px;padding:20px;max-width:900px}.form label span{display:block;font-size:13px;color:var(--soluk)}.form label>*{width:100%}.genis{grid-column:1/-1}
+.sayilar{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:18px}.sayilar>*{background:#fff;border:1px solid var(--cizgi);border-radius:8px;padding:14px;text-decoration:none;color:var(--soluk)}.sayilar b{display:block;font-size:24px;color:var(--ana)}
+.kutu{background:#fff;border:1px solid var(--cizgi);border-radius:8px;padding:16px 18px;margin-bottom:16px}.kutu .kaydir{margin:0}
+.izgara{columns:3 260px;column-gap:16px;margin-top:14px}.bolum{break-inside:avoid;border-top:4px solid var(--ana)}.bolum ul{list-style:none;margin:0;padding:0}.bolum li{padding:4px 0}
+.mesaj{background:#dcefe6;padding:10px 14px;border-radius:6px}.hata{background:#fbe3dd;color:#7d2413;padding:10px 14px;border-radius:6px}.bos{color:var(--soluk)}.metin,article p,td small{white-space:pre-wrap}
+.sec{display:block;margin:8px 0}.kisa{width:90px}.kirmizi{color:#a3321d}.gez{display:flex;gap:12px;align-items:center}.cocuk{font-size:20px;margin-top:24px}
+.takvim td{height:92px;width:14.28%;min-width:96px}.olay{display:block;background:var(--acik);border-radius:4px;padding:2px 6px;font-size:12px;margin-top:3px}
+.girisekran{display:grid;place-items:center;min-height:100vh;padding:16px}.giris{background:#fff;border:1px solid var(--cizgi);border-radius:12px;padding:30px;width:100%;max-width:380px}.giris h1{font-size:19px}.giris label{display:block;margin-bottom:14px}.giris input{width:100%}.giris button{width:100%}
+.imza{display:flex;justify-content:space-between;margin-top:50px}
+@media(max-width:820px){.kisi div{right:auto;left:0}#menuac{display:block}nav{display:none;position:absolute;background:#fff;z-index:8;box-shadow:0 8px 30px #0004;width:270px;max-height:80vh;overflow:auto}nav.acik{display:block}main{padding:16px 14px 50px}header{padding:8px 12px;gap:10px}header .ara{order:9;flex-basis:100%;max-width:none}input,select,textarea{font-size:16px}}
+@media print{header,nav,.uyari,.yazma,.mesaj{display:none!important}main{padding:0}.karne{break-after:page;border:0}body{background:#fff}}
+header input,header select{color:var(--yazi)}
+
+html:not(.web) #yazdir{display:none}.sec-kisi{max-width:560px}.sec-kisi .kisiler{display:grid;gap:10px;margin:16px 0}.sec-kisi .kisiler button{text-align:left;padding:12px 16px;min-height:48px}.sec-kisi .kisiler b{display:block}
+.uyari button{padding:1px 8px;font-size:13px;margin-left:8px;background:#fff}progress{accent-color:var(--ana)}
+dialog{border:0;border-radius:10px;padding:22px;max-width:360px}dialog::backdrop{background:#0007}dialog div{display:flex;gap:10px;justify-content:flex-end;margin-top:14px}
+#app[aria-busy=true]{opacity:.6}@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<div id="app" class="girisekran"><div class="giris"><div class="logo">BB<b>12</b></div><h1>Program açılıyor</h1><p id="durum">Hazırlanıyor…</p><progress id="ilerle" max="100" value="5" style="width:100%"></progress><p class="bos">İlk açılış yarım dakika sürebilir.</p></div></div>
+<dialog id="sor"><p id="soru"></p><div><button id="hayir">Vazgeç</button><button id="evet" class="ana">Evet</button></div></dialog>
+<script src="kod.js"></script>
+<script type="module" src="uygulama.js"></script>
+</body></html>

@@ -1,7 +1,12 @@
 # BB12
 
-Türkçe okul yönetim programı, deneme sürümü. Yalnız uydurma veriyle kullanın; gerçek öğrenci bilgisi yüklemeyin.
+Türkçe okul yönetim programı, deneme sürümü.
 
-- **Mac'te:** `BB12 Baslat.command` dosyasına çift tıklayın.
-- **GitHub'da:** Code > Codespaces > Create codespace on main. Program kendiliğinden açılır.
-- **Şifreler:** İlk açılışta oluşan `GIRIS-BILGILERI.txt` dosyasında. Bu dosya ve `veri/` klasörü GitHub'a gönderilmez.
+**Programı açmak için tıklayın: https://alikemal007.github.io/bb12/**
+
+- Kurulum ve şifre istemez. Müdür, öğretmen, veli veya öğrenci seçilir.
+- Kişiler uydurmadır. Gerçek öğrenci bilgisi girmeyin.
+- Değişiklikler yalnız kullanılan tarayıcıda kalır, başkaları görmez.
+- Mac'te kurulu sürüm için `BB12 Baslat.command` dosyasına çift tıklayın.
+
+`docs/` klasörü web sürümüdür; `web/` içindeki köprü dosyalarıyla ana programdan hazırlanır. Python'un tarayıcı sürümü Pyodide'dır (MPL-2.0).
